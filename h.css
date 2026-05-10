@@ -1,0 +1,137 @@
+body{
+            margin: 0;
+            font-family: Arial;
+            background:
+            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url("4.png");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        nav{
+            background-color: rgba(0,0,0,0.8);
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: crimson;
+        }
+
+        .hero{
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1{
+            font-size: 70px;
+        }
+
+        .hero p{
+            font-size: 22px;
+            width: 70%;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .section-title{
+            text-align: center;
+            font-size: 45px;
+            margin-top: 50px;
+        }
+
+        .small-line{
+            text-align: center;
+            color: lightgray;
+            font-style: italic;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+
+        .card{
+            width: 260px;
+            background-color: rgba(255,255,255,0.08);
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px;
+            transition: 0.4s;
+            display: inline-block;
+            vertical-align: top;
+            text-align: center;
+        }
+
+        .card:hover{
+            transform: scale(1.08);
+            box-shadow: 0 0 20px crimson;
+        }
+
+        .card img{
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .card h2{
+            margin-top: 15px;
+        }
+
+        .card p{
+            padding: 15px;
+            line-height: 1.6;
+        }
+
+        .btn{
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background-color: crimson;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background-color: white;
+            color: black;
+        }
+
+        .center{
+            text-align: center;
+        }
+
+        .power-box{
+            width: 80%;
+            margin: auto;
+            background-color: rgba(255,255,255,0.08);
+            padding: 30px;
+            border-radius: 15px;
+            line-height: 1.9;
+            font-size: 18px;
+        }
+
+        .quote{
+            text-align: center;
+            font-size: 28px;
+            margin: 70px 20px;
+            font-style: italic;
+            color: lightgray;
+        }
+
+        footer{
+            background-color: rgba(0,0,0,0.8);
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
